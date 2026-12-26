@@ -10,8 +10,6 @@ cmake -P scripts/check.cmake            # every gate, as CI and the factory run 
 ## Coverage
 
 - `tests/physics_test.cpp`: Covers collision logic for circles and polygons (Voronoi regions), elastic collision conservation (energy/momentum), free-fall integration, resting/sleeping behavior, distance joint maintenance, and validation errors (invalid polygons, body counts, etc.).
-- `tests/text_test.cpp`: Tests basic string normalization logic (trimming, case folding) and error handling for blank inputs.
-- `tests/text_properties_test.cpp`: Property-based tests using Catch2 generators to verify idempotence and whitespace stripping.
 
 ## Policy
 
